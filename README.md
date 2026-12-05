@@ -73,6 +73,16 @@ for **non-commercial use** (CC BY-NC 4.0, see [License](#license)).
 - **One model, all languages.** There is no language input; the model was trained language-balanced on all 12
   languages.
 
+## Where it fits
+
+Turn-taking systems are often sorted by where the decision is made: **L0** a separate module outside the dialogue
+model, **L1** a small predictor reading the dialogue model's hidden states, **L2** the decision emitted as part of the
+model's output tokens (as in full-duplex speech models such as Moshi), **L3** both speakers in one shared internal
+space. Indic TurnFormer is an **L0** system, but a semantic one: it decides from the speech whether the speaker has
+*finished*, not only whether they went silent, and it is its own VAD. Being outside the dialogue model, it works with
+any ASR / LLM / TTS stack, including closed API models, and its time-to-end output lets the agent start the LLM before
+the turn ends.
+
 ## Repository layout
 
 | path | what |
