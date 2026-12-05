@@ -73,6 +73,8 @@ for **non-commercial use** (CC BY-NC 4.0, see [License](#license)).
 - **One model, all languages.** There is no language input; the model was trained language-balanced on all 12
   languages.
 
+Full details (no pretrained base model; every layer, shape and parameter count): [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Where it fits
 
 Turn-taking systems are often sorted by where the decision is made: **L0** a separate module outside the dialogue
@@ -90,6 +92,7 @@ the turn ends.
 | `indic_turn_former/` | the library: model (+ `weights/`), streaming `Endpointer`, CLI, targets, data / mixing, augmentation, losses, trainer |
 | [`train/`](train/README.md) | the training recipe that built the released model: data preparation, tokenizer, mix, training (stages, hyperparameters, hours per language) |
 | [`finetune/`](finetune/README.md) | fine-tuning the released model: domain / language emphasis, continual training with replay, new languages |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | the full architecture: every layer, shape and parameter count, streaming, decision rules, file format |
 | [`docs/DATA_FORMAT.md`](docs/DATA_FORMAT.md) | the input format for your own data |
 | `tools/export.py` | training checkpoint → deployable model file |
 | `configs/` | example data plans (multilingual, fine-tune, continual with replay), input table and noise manifest |
