@@ -3,8 +3,8 @@ name = "indic-turn-former"
 version = "1.0.0"
 description = "Streaming semantic end-of-turn detection + VAD in one 4.6M-parameter model for 11 Indian languages and English"
 readme = "README.md"
-license = "Apache-2.0"
-license-files = ["LICENSE"]
+license = "Apache-2.0 AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "LICENSE-MODEL"]
 requires-python = ">=3.10"
 keywords = ["end-of-turn", "turn-detection", "endpointing", "vad", "voice-activity-detection", "voice-agents",
             "streaming", "speech", "indic", "multilingual"]

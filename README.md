@@ -41,7 +41,8 @@ for chunk in caller_audio_16k():                      # float32 mono 16 kHz, any
             ep.reset()
 ```
 
-CPU-only servers: install the CPU build of PyTorch first.
+CPU-only servers: install the CPU build of PyTorch first. The code is Apache-2.0; the model weights are licensed
+for **non-commercial use** (CC BY-NC 4.0, see [License](#license)).
 
 | option | values |
 |---|---|
@@ -106,7 +107,11 @@ background noise / music / talkers, and longer silences.
 
 ## License
 
-Code and model: Apache-2.0 (`LICENSE`).
+- **Code** (everything except the model file): Apache-2.0, see [`LICENSE`](LICENSE).
+- **Model weights** (`indic_turn_former/weights/indic_turn_former_v1.pt`): **CC BY-NC 4.0**, see
+  [`LICENSE-MODEL`](LICENSE-MODEL): free for research and other **non-commercial** use, with attribution. The
+  restriction comes from the licences of the training data. Models you train yourself with this code are yours to
+  license.
 
 ## Citation
 
