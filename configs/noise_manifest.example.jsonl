@@ -1,0 +1,4 @@
+{"audio_filepath": "noise/cafe_01.wav", "duration": 61.2, "category": "noise"}
+{"audio_filepath": "noise/street_07.wav", "duration": 45.0, "category": "noise"}
+{"audio_filepath": "music/instrumental_03.flac", "duration": 180.4, "category": "music"}
+{"audio_filepath": "talkers/background_speech_12.wav", "duration": 95.8, "category": "speech"}

@@ -1,0 +1,14 @@
+{
+ "_comment": "Stage 2 of the released model: every clip every epoch, languages balanced, class shares 0.5 / 0.2 / 0.3. Paths are relative to this file. Build your own with train/build_mix.py.",
+ "mode": "all",
+ "max_repeat": 3.0,
+ "class_share": {"turn": 0.5, "sentence": 0.2, "monologue": 0.3},
+ "sources": [
+  {"path": "../data/conversations_hin/prepared", "class": "turn"},
+  {"path": "../data/conversations_8khz_hin/prepared", "class": "turn", "telephony": true},
+  {"path": "../data/conversations_tam/prepared", "class": "turn"},
+  {"path": "../data/read_sentences_tam_cuts/prepared", "class": "sentence"},
+  {"path": "../data/read_sentences_eng_cuts/prepared", "class": "sentence"},
+  {"path": "../data/long_form_mar/prepared", "class": "monologue", "weight": 0.5}
+ ]
+}

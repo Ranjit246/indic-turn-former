@@ -1,0 +1,14 @@
+{
+ "_comment": "Stage 3 of the released model: 2,000 h per epoch, English 30 %, Hindi 40 %, the other languages share the remaining 30 % (replay). Use with finetune/finetune.py.",
+ "mode": "budget",
+ "epoch_hours": 2000,
+ "max_repeat": 3.0,
+ "class_share": {"turn": 0.7, "sentence": 0.2, "monologue": 0.1},
+ "language_share": {"eng": 0.3, "hin": 0.4, "rest": 0.3},
+ "sources": [
+  {"path": "../data/conversations_hin/prepared", "class": "turn"},
+  {"path": "../data/conversations_eng/prepared", "class": "turn"},
+  {"path": "../data/read_sentences_all_cuts/prepared", "class": "sentence"},
+  {"path": "../data/long_form_all/prepared", "class": "monologue"}
+ ]
+}

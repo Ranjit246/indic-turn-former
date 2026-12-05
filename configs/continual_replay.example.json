@@ -1,0 +1,14 @@
+{
+ "_comment": "Continual training: new data gets 95 % of every epoch, earlier data is replayed at 5 % so nothing is forgotten. Use with finetune/finetune.py --init <released model>.",
+ "mode": "budget",
+ "epoch_hours": 1500,
+ "max_repeat": 3.0,
+ "class_share": {"turn": 0.5, "sentence": 0.2, "monologue": 0.3},
+ "group_share": {"new": 0.95, "replay": 0.05},
+ "sources": [
+  {"path": "../data/new_language_conversations/prepared", "class": "turn", "group": "new"},
+  {"path": "../data/new_language_read_cuts/prepared", "class": "sentence", "group": "new"},
+  {"path": "../data/previous_conversations/prepared", "class": "turn", "group": "replay"},
+  {"path": "../data/previous_read_cuts/prepared", "class": "sentence", "group": "replay"}
+ ]
+}

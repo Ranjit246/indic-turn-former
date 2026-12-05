@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+runs/
+data/
+dist/
+build/
+*.egg-info/
+*.pt
+!indic_turn_former/weights/*.pt
+.venv/

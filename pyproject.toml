@@ -1,0 +1,29 @@
+[project]
+name = "indic-turn-former"
+version = "1.0.0"
+description = "Streaming semantic end-of-turn detection + VAD in one 4.6M-parameter model for 11 Indian languages and English"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["end-of-turn", "turn-detection", "endpointing", "vad", "voice-activity-detection", "voice-agents",
+            "streaming", "speech", "indic", "multilingual"]
+dependencies = ["torch>=2.1", "torchaudio>=2.1", "numpy", "soundfile"]
+
+[project.optional-dependencies]
+train = ["scipy", "pandas", "scikit-learn", "sentencepiece", "silero-vad", "onnxruntime"]
+
+[project.scripts]
+indic-turn-former = "indic_turn_former.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ranjit246/indic-turn-former"
+Model = "https://huggingface.co/Ranjit/indic-turn-former"
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["indic_turn_former"]
+artifacts = ["indic_turn_former/weights/*.pt"]
